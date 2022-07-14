@@ -9,10 +9,9 @@ The **PedSCAtlas** allows for quick exploration, visualization of gene expressio
 
 ## Datasets
 
-There are currently two pediatric cancer datasets available on the atlas, Acute Leukemias and Wilms Tumor. In addition to the pediatric cancer single cell and single nucleus datasets, the atlas also contains healthy (H) young adult scRNA-seq bone marrow data combined with the acute leukemias data, and a separate adult H bone marrow scRNA-seq dataset accessible via the *ImmuneCell* module. For each cancer type, there is an accompanying bulkRNA-seq dataset accessible via the *BulkExpression* module. The modules will be explained in detail later. The table below lists the RNA sequencing type, data source, disease type, number of samples, and number of cells associated with each **PedSCAtlas** dataset available currently.
+There are currently two pediatric cancer datasets available on the atlas, Acute Leukemias and Wilms Tumor. In addition to the pediatric cancer single cell and single nucleus datasets, the atlas also contains healthy (H) young adult scRNA-seq bone marrow data combined with the acute leukemias data, and a separate adult H bone marrow scRNA-seq dataset accessible via the *ImmuneCell* module. For each cancer type, there is an accompanying bulkRNA-seq dataset accessible via the *BulkExpression* module. The modules will be explained in detail later. The excel table located [here]() lists the RNA sequencing type, data source, disease type, number of samples, and number of cells associated with each **PedSCAtlas** dataset available currently. For each pediatric cancer type, the following subtypes are available:
 
-| **PedSCAtlas Dataset** | **Source** | **RNA sequencing type** | **Disease Types** | **N Samples** | **N Cells** |
-| :----: | :----: | :----: | :----: | :----: | :----: |
-| Acute Leukemia |Bhasin Lab| Single Cell (SC) | AML, <br> B/Myeloid MPAL, <br> T/Myeloid MPAL, <br> T-ALL, <br>  B-ALL, <br>| 20, <br> 3, <br> 2, <br> 10, <br> 4, <br>| 65k, <br> 11k, <br> 5k, <br> 28k, <br> 8k, <br>|
-| Acute Leukemia | [GSE154109](https://pubmed.ncbi.nlm.nih.gov/32692727/) | SC | AML, <br> B-ALL, <br> Young Adult H | 8, <br> 7, <br> 4| 12k, <br> 10k, <br> 6k |
-| Acute Leukemia | [ScPCA](https://scpca.alexslemonade.org/) | SC | AML, <br> Young Adult H, <br> T/Myeloid MPAL | 20, <br> 2, <br> 2 | 86k, <br> 13k, <br> 12k | Acute Leukemia | [TARGET](https://ocg.cancer.gov/programs/target) | Bulk | AML, <br> B-ALL, <br> T-ALL, <br> B/Myeloid MPAL, <br> T/Myeloid MPAL | 274, <br> 11, <br> 264, <br> 23, <br> 29 |
+| **Acute Leukemia** | **Wilms Tumor** |
+| :---: | :---: |
+| Acute Myeloid Leukemia (AML) <br> T-Cell Acute Lymphoblastic Leukemia (T-ALL) <br> B-Cell Acute Lymphoblastic Leukemia (B-ALL) <br> B/Myeloid Mixed Phenotype Acute Leukemia (B/My MPAL) <br> T/Myeloid Mixed Phenotype Acute Leukemia (T/My MPAL) | Anaplastic Wilms Tumor <br> Favorable Wilms Tumor |
+
