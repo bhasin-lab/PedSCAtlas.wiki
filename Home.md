@@ -1,4 +1,4 @@
-<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/a57553f1627754653f8447d93788ba4e7a2c3132/PedSCAtlas_logo.png" width="200"> <img src="https://github.com/bhasin-lab/PedSCAtlas/blob/cc2744405a40247f95fee6bd8ed81c62d7379b33/dev_logo.png" width="270">
+<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/8fa90b001fad1cc60fde909063f762096cad29c1/www/PedSCAtlas_logo.png" width="200"> <img src="https://github.com/bhasin-lab/PedSCAtlas/blob/8fa90b001fad1cc60fde909063f762096cad29c1/www/dev_logo.png" width="270">
 ***
 ## About
 The **Ped**iatric **S**ingle **C**ell Cancer **Atlas** (**PedSCAtlas**) was developed by the [Bhasin Systems Biomedicine Lab at Emory University](http://www.bhasinlab.org/) in collaboration with the [Aflac Cancer & Blood Disorders Center at Children's Healthcare of Atlanta](https://www.choa.org/medical-services/cancer-and-blood-disorders). The atlas is located at https://bhasinlab.bmi.emory.edu/PediatricSC/. You can learn more about the methods used to develop the atlas in our 2021 *blood* [asbtract](https://ashpublications.org/blood/article/138/Supplement%201/3488/479636/Pediatric-Single-Cell-Cancer-Atlas-An-Integrative) presented at the ASH conference, *Pediatric Single Cell Cancer Atlas: An Integrative Web-Based Resource for Single Cell Transcriptome Data from Pediatric Leukemias*.
@@ -19,3 +19,17 @@ For each pediatric cancer type, the following subtypes are available:
 | Wilms Tumor | Anaplastic Wilms Tumor <br> Favorable Wilms Tumor |
 
 ## Modules
+
+There are currently four modules available on the atlas. Each module offers a different method to analyze the chosen pediatric cancer dataset. 
+
+* The *SingleCell* module allows users to visualize cell locations on a UMAP (Uniform Manifold Approximation and Projection) plot along with certain cell details (cluster id, cell type label, disease type, etc.), visualize gene expression or pathway enrichment on a UMAP or violin plot. 
+
+* The *ImmuneCell* module allows users to visualize the expression of a gene in healthy adult bone marrow cells (including immune and hematopoietic stem cells) on a UMAP. This is useful to determine if a proposed blood cancer biomarker is malignant cell (or blast) specific or if it has expression in non-malignant cell types.
+
+* The *Biomarkers* module allows users to explore pre-defined disease subtype biomarker sets and visualize their expression on UMAP or violin plots, grouped by different cell aspects. 
+
+* The *BulkExpression* module allows users to input gene names and visualize gene expression or gene set enrichment of bulkRNA-seq expression datasets for the chosen pediatric cancer type. Also, the module allows for survival analysis of the input gene or gene set, and produces a kaplan-meier plot and survival statistics based on survival association. 
+
+## User Guide
+
+Please see the Wiki User Guide [page](https://github.com/bhasin-lab/PedSCAtlas/wiki/User-Guide) for detailed instructions and examples of how to use the **PedSCAtlas**.
