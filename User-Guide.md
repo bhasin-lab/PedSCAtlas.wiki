@@ -34,7 +34,7 @@ The user can also filter the cells based on gene expression when "UMAP with Gene
 
 ## ImmuneCell Module
 
-The **ImmuneCell* module allows users to plot gene expression in the adult healthy bone marrow dataset. The user inputs a gene and a feature plot is generated, showing gene expression on a UMAP. This is useful for examining if a potential biomarker is malignant cell specific in blood cancers, or if there is some expression in non-malignant immune and hematopoietic stem cells. 
+The **ImmuneCell** module allows users to plot gene expression in the adult healthy bone marrow dataset. The user inputs a gene and a feature plot is generated, showing gene expression on a UMAP. This is useful for examining if a potential biomarker is malignant cell specific in blood cancers, or if there is some expression in non-malignant immune and hematopoietic stem cells. 
 
 <img src="https://github.com/bhasin-lab/PedSCAtlas/blob/1d45f8018f7db0065708d5efb258ffac725f9017/github_files/immunecell.png" width="300">
 
