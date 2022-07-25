@@ -22,7 +22,7 @@ For each pediatric cancer type, the following subtypes are available:
 
 There are currently four modules available on the atlas. Each module offers a different method to analyze the chosen pediatric cancer dataset. 
 
-* The *SingleCell* module allows users to visualize cell locations on a UMAP (Uniform Manifold Approximation and Projection) plot along with certain cell details (cluster id, cell type label, disease type, etc.), visualize gene expression or pathway enrichment on a UMAP or violin plot. 
+* The *SingleCell* module allows users to visualize cell locations on a UMAP (Uniform Manifold Approximation and Projection) plot along with certain cell details (cluster id, cell type label, disease type, etc.), visualize gene expression or pathway enrichment on a UMAP or violin plot, and visualize statistical differences in pathway enrichment on ribbon plots. 
 
 * The *ImmuneCell* module allows users to visualize the expression of a gene in healthy adult bone marrow cells (including immune and hematopoietic stem cells) on a UMAP. This is useful to determine if a proposed blood cancer biomarker is malignant cell (or blast) specific or if it has expression in non-malignant cell types.
 
