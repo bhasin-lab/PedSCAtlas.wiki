@@ -32,6 +32,8 @@ Then, they can choose a method to analyze or visualize the dataset using the *Vi
 
 The user can also filter the cells based on gene expression when "UMAP with Gene Expression" is chosen, using the slider at the bottom. If the user wants to only view cells with high expression, they can increase the slider closer to 100. The "Pathway Enrichment" viewing options allow the user to plot enrichment of pre-determined HALLMARK and BIOCARTA pathways.
 
+If the "Ribbon Plot with Multiple Pathways" option is chosen, the user can visualize the differential enrichment of multiple pathways chosen within the cell types present in the dataset. Once the pathways are selected and two groups are selected to compare, a ribbon plot is generated with colored ribbons for if the pathway is highly enriched in each group.
+
 ## ImmuneCell Module
 
 The **ImmuneCell** module allows users to plot gene expression in the adult healthy bone marrow dataset. The user inputs a gene and a feature plot is generated, showing gene expression on a UMAP. This is useful for examining if a potential biomarker is malignant cell specific in blood cancers, or if there is some expression in non-malignant immune and hematopoietic stem cells. 
