@@ -24,11 +24,11 @@ Once a dataset is chosen, the **PedSCAtlas** main page appears. The user adjusts
 
 The **SingleCell** module offers users a way to visualize and interact with the sc- snRNA-seq data of their chosen pediatric cancer type. The user can filter the disease subtypes they want to analyze by checking and unchecking the subtype boxes in the *Choose Disease Type to Show:* section of the module. With every module, the user must click the *Press to Update Plot* button to generate a plot with their selected options.
 
-<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/0edb81128c68e65b46bdc2002978cca0574d4fc3/github_files/singlecell.png" width="300">
+<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/0edb81128c68e65b46bdc2002978cca0574d4fc3/github_files/singlecell.png" width="200">
 
 Then, they can choose a method to analyze or visualize the dataset using the *Viewing Format* section. If the "UMAP with Groups" option is chosen, the user has the option to color the cells on the UMAP plot by assigned cluster, cell type, disease type, and more. If one of the "Gene Expression" viewing formats is chosen, the user can enter a gene of their choice and the gene expression will be plotted in a violin plot, grouped by the "data aspect" chosen on the x-axis. If the "Disease Type" or "Cell Type" options are chosen, an extra comparison option will appear, allowing the user to perform a statistical comparison of means.
 
-<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/4a53ac5120bcb227266a69a0ad8f32005fc1a5cd/github_files/singlecell_gene.png" width="300">
+<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/4a53ac5120bcb227266a69a0ad8f32005fc1a5cd/github_files/singlecell_gene.png" width="200">
 
 The user can also filter the cells based on gene expression when "UMAP with Gene Expression" is chosen, using the slider at the bottom. If the user wants to only view cells with high expression, they can increase the slider closer to 100. The "Pathway Enrichment" viewing options allow the user to plot enrichment of pre-determined HALLMARK and BIOCARTA pathways.
 
@@ -38,13 +38,13 @@ If the "Ribbon Plot with Multiple Pathways" option is chosen, the user can visua
 
 The **ImmuneCell** module allows users to plot gene expression in the adult healthy bone marrow dataset. The user inputs a gene and a feature plot is generated, showing gene expression on a UMAP. This is useful for examining if a potential biomarker is malignant cell specific in blood cancers, or if there is some expression in non-malignant immune and hematopoietic stem cells. 
 
-<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/1d45f8018f7db0065708d5efb258ffac725f9017/github_files/immunecell.png" width="300">
+<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/1d45f8018f7db0065708d5efb258ffac725f9017/github_files/immunecell.png" width="200">
 
 ## Biomarkers Module
 
 The **Biomarkers** module allows users to plot enrichment of pre-determined disease subtype biomarker sets for their chosen pediatric cancer type. The enrichment can be plotted on a UMAP or plotted on a violin plot, grouped by the same "Data Aspects" choices available in the **SingleCell** module. 
 
-<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/dee5d390977d217175870978282e7cc99b7b10a0/github_files/biomarkers.png" width="300">
+<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/dee5d390977d217175870978282e7cc99b7b10a0/github_files/biomarkers.png" width="200">
 
 When the user chooses a disease subtype in the *Biomarker Set* section, the genes for that biomarker set are printed in the *Messages* box on the main page. For example, the B-MPAL biomarker set consists of *S100A16, ATF3, GALNT2, KCNK12, MTRN2L12, HBEGF, CDKN1A, IFRD1, PLIN2, CD81, NR4A1, DDIT3, RFLNB, CBX4,* and *UBE2S* genes.
 
@@ -52,13 +52,19 @@ When the user chooses a disease subtype in the *Biomarker Set* section, the gene
 
 The **BulkExpression** module allows users to view gene expression or gene enrichment in the bulk expression dataset of their chosen pediatric cancer type. This module is currently not available for the RMS dataset. The user can choose to perform statistical comparisons in the bottom box to examine if there are significant differences in expression or enrichment between groups, with options for Wilcox T-tests and One-Way ANOVA tests between subtypes.
 
-<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/3302ce72eb8c567f3f605f350bc48bb7b9eb5f86/github_files/bulkExpression.png" width="300">
+<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/3302ce72eb8c567f3f605f350bc48bb7b9eb5f86/github_files/bulkExpression.png" width="200">
 
 In addition, the user can choose to perform survival analysis with their inputs by selecting the "Survival" option in the *View Exp or Survival* dropdown. They can choose to examine the survival association with the gene expression or enrichment in all disease subtypes or one specific subtype.
 
 ## Prediction Module 
 
-The **Prediction** module allows users to input their own acute leukemia expression data, then the atlas will predict the acute leukemia subtype according to the expression of the genes in the biomarker sets for the subtypes available in the **Biomarker** module. 
+The **Prediction** module allows users to input their own acute leukemia normalized bulk RNA data, then the atlas will predict the acute leukemia subtype according to the expression of the genes in the biomarker sets for the subtypes available in the **Biomarker** module. See the file, [example_data.csv](https://github.com/bhasin-lab/PedSCAtlas/blob/1879545972a0cead40cbedb7a1ebb7b482f9b476/github_files/example_data.csv), for the correct formatting and the specific genes needed for the bulk RNA expression input. If all the leukemia biomarker genes are not present in the user's dataset, the atlas will estimate the values for each sample based on the median sample value across the input genes. 
+
+<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/1879545972a0cead40cbedb7a1ebb7b482f9b476/github_files/prediction.png" width="200">
+
+Once the user inputs their correctly formatted, normalized bulk RNA expression csv file, the atlas will estimate the subtypes for each sample present and output a table, shown in the "Table" box of the main page. 
+
+<img src="https://github.com/bhasin-lab/PedSCAtlas/blob/1879545972a0cead40cbedb7a1ebb7b482f9b476/github_files/prediction_result.png" width="500">
 
 ## Example Use
 
