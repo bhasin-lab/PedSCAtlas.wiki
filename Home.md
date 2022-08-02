@@ -21,7 +21,7 @@ For each pediatric cancer type, the following subtypes are available:
 
 ## Modules
 
-There are currently four modules available on the atlas. Each module offers a different method to analyze the chosen pediatric cancer dataset. 
+There are currently five modules available on the atlas. Each module offers a different method to analyze the chosen pediatric cancer dataset. 
 
 * The *SingleCell* module allows users to visualize cell locations on a UMAP (Uniform Manifold Approximation and Projection) plot along with certain cell details (cluster id, cell type label, disease type, etc.), visualize gene expression or pathway enrichment on a UMAP or violin plot, and visualize statistical differences in pathway enrichment on ribbon plots. 
 
@@ -30,6 +30,8 @@ There are currently four modules available on the atlas. Each module offers a di
 * The *Biomarkers* module allows users to explore pre-defined disease subtype biomarker sets and visualize their expression on UMAP or violin plots, grouped by different cell aspects. 
 
 * The *BulkExpression* module allows users to input gene names and visualize gene expression or gene set enrichment of bulkRNA-seq expression datasets for the chosen pediatric cancer type. Also, the module allows for survival analysis of the input gene or gene set, and produces a kaplan-meier plot and survival statistics based on survival association. 
+
+* The *Prediction* module is currently only available for the Acute Leukemia dataset, and allows for the prediction of leukemia subtypes of a user's samples based on bulk RNA expression input for those samples. The module uses an SVM classifier to predict each samples' leukemia subtype based on the expression of pre-determined leukemia subtype biomarkers. 
 
 ## User Guide
 
