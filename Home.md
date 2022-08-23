@@ -9,7 +9,7 @@ The **PedSCAtlas** allows for quick exploration, visualization of gene expressio
 
 ## Datasets
 
-There are currently three pediatric cancer datasets available on the atlas, Acute Leukemias, Wilms Tumor, and Rhabdomyosarcoma (RMS). In addition to the pediatric cancer single cell and single nucleus datasets, the atlas also contains healthy (H) young adult scRNA-seq bone marrow data combined with the acute leukemias data, and a separate adult H bone marrow scRNA-seq dataset accessible via the *ImmuneCell* module. For each cancer type, there is an accompanying bulkRNA-seq dataset accessible via the *BulkExpression* module. The modules will be explained in detail later. The excel table located [here](https://github.com/bhasin-lab/PedSCAtlas/blob/f7f3861278d6a93777b27202055ce23d75b905ef/github_files/Table1.xlsx) lists the RNA sequencing type, data source, disease type, number of samples, and number of cells associated with each **PedSCAtlas** dataset available currently. 
+There are currently five pediatric cancer datasets available on the atlas: Acute Leukemia, Wilms Tumor, Rhabdomyosarcoma (RMS), Ependymoma (EPN), and Premature Acute Lymphoblastic Leukemia (ALL). In addition to the pediatric cancer single cell and single nucleus datasets, the atlas also contains healthy young adult scRNA-seq bone marrow (BM) data combined with the acute leukemias data, healthy pediatric scRNA-seq BM data combined with the premature ALL dataset, and a separate adult healthy bone marrow scRNA-seq dataset accessible via the *ImmuneCell* module. For most cancer types, there is an accompanying bulkRNA-seq dataset accessible via the *BulkExpression* module. The modules will be explained in detail later. The excel table located [here](https://github.com/bhasin-lab/PedSCAtlas/blob/8decf516dc7cbca4e2bb7b724d36c7dcca6830fb/github_files/Tables.xlsx) lists the RNA sequencing type, data source, disease type, number of samples, and number of cells associated with each **PedSCAtlas** dataset available currently. 
 
 For each pediatric cancer type, the following subtypes are available:
 
@@ -18,6 +18,8 @@ For each pediatric cancer type, the following subtypes are available:
 | Acute Leukemia | Acute Myeloid Leukemia (AML) <br> T-Cell Acute Lymphoblastic Leukemia (T-ALL) <br> B-Cell Acute Lymphoblastic Leukemia (B-ALL) <br> B/Myeloid Mixed Phenotype Acute Leukemia (B/My MPAL) <br> T/Myeloid Mixed Phenotype Acute Leukemia (T/My MPAL) | 
 | Wilms Tumor | Anaplastic Wilms Tumor <br> Favorable Wilms Tumor |
 | Rhabdomyosarcoma (RMS) | Alveolar RMS (ARMS) <br> Embryonal RMS (ERMS) |
+| Ependymoma (EPN) | Supratentorial (ST) <br> Posterior Fossa (PF) <br> Spinal (SP) |
+| Premature Acute Lymphoblastic Leukemia <br> (pre ALL) | Pre-B ALL High Hyper Diploid (HDD) <br> Pre-B ALL t(12;21) (ETV6-RUNX1) <br> Pre-T ALL |
 
 ## Modules
 
